@@ -43,7 +43,7 @@
                     <canvas id="canvasContainer" style="border: 1px solid #000;" width="560" height="420"></canvas>
                 </p>
                 <p>
-                    Keys: <b>W</b> - UP | <b>S</b> - DOWN | <b>A</b> - LEFT | <b>D</b> - RIGHT
+                    Keys: <b>W/↑</b> - UP | <b>S/↓</b> - DOWN | <b>A/←</b> - LEFT | <b>D/→</b> - RIGHT
                 </p>
 
             </div>
@@ -93,16 +93,20 @@
                         var newEvent;
                         //console.log(event.keyCode);
                         switch(event.keyCode) {
-                            case 87://38:
+                            case 87: // W
+                            case 38: // Up arrow
                                 newEvent = 'up';
                                 break;
-                            case 83://40:
+                            case 83: // S
+                            case 40: // Down arrow
                                 newEvent = 'down';
                                 break;
-                            case 65://37:
+                            case 65: // A
+                            case 37: // Left arrow
                                 newEvent = 'left';
                                 break;
-                            case 68://39:
+                            case 68: // D
+                            case 39: // Right arrow
                                 newEvent = 'right';
                                 break;
                         }
